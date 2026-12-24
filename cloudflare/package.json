@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "site": "rm -rf site && mkdir site && cd .. && cp -R index.html css js model fb.png icon.png cloudflare/site/",
+    "deploy": "pnpm run site && cf deploy ./site"
+  },
+  "devDependencies": {
+    "cf": "1.4.0"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
